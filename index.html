@@ -1,18 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>app name</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-  <body>
-    <div class="app">
-      <p>Test app</p>
-      <button id="testBtn">Button</button>
+  <!-- CUSTOM TITLEBAR -->
+  <div id="titlebar">
+    <span class="title">Pomodoro</span>
+
+    <div class="window-buttons">
+      <button id="minimize">─</button>
+      <button id="maximize">⬜</button>
+      <button id="close">✕</button>
     </div>
+  </div>
 
-    <script src="script.js"></script>
-  </body>
+  <div class="container">
+    <h2 id="mode">Work Time</h2>
+    <div id="timer">25:00</div>
+
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
-

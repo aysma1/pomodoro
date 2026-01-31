@@ -1,26 +1,123 @@
+/* RESET */
 * {
   box-sizing: border-box;
 }
 
-
-body {
+html, body {
   margin: 0;
-  width: 100vw;
-  height: 100vh;
+  padding: 0;
+  background: #0f1115;
+  color: #eaeaf0;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+}
 
-  background: white;
-  user-select: none;
+/* TITLEBAR */
+#titlebar {
+  height: 36px;
+  background: #151820;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
   -webkit-app-region: drag;
+  border-bottom: 1px solid #222530;
 }
 
-.app {
-  padding: 16px;
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.9;
 }
 
-button,
-input,
-textarea,
-select {
+.window-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.window-buttons button {
   -webkit-app-region: no-drag;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #cfd2dc;
+  font-size: 13px;
   cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.window-buttons button:hover {
+  background: #2a2e3b;
+}
+
+#close:hover {
+  background: #e81123;
+  color: white;
+}
+
+/* CONTENT */
+.container {
+  height: calc(100vh - 36px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+/* MODE */
+#mode {
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #8f93a2;
+}
+
+/* TIMER */
+#timer {
+  font-size: 72px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.buttons button {
+  padding: 10px 22px;
+  font-size: 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #1e2230;
+  color: #eaeaf0;
+  transition: all 0.2s ease;
+}
+
+.buttons button:hover {
+  background: #2a2f42;
+}
+
+#start {
+  background: linear-gradient(135deg, #4ade80, #22c55e);
+  color: #0f1115;
+  font-weight: 600;
+}
+
+#start:hover {
+  opacity: 0.9;
+}
+
+#stop {
+  background: #272a36;
+}
+
+#reset {
+  background: #272a36;
 }
